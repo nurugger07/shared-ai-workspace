@@ -1,0 +1,29 @@
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
+# Editor files
+.vscode/
+*.swp
+*.swo
+*~
+
+# Local project-specific content that shouldn't be shared
+reference/private/
+personal-notes.md
+
+# Machine-specific Claude Code settings
+.claude/settings.local.json
+
+# User memory and profiles (privacy protection)
+user-memory/
